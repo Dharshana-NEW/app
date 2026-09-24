@@ -42,7 +42,8 @@ public class AnalyticsService {
         Instant lastLogin = last != null ? last.getLoginTime() : null;
         Instant lastLogout = last != null ? last.getLogoutTime() : null;
         Long lastSession = last != null ? last.getDurationSeconds() : null;
-        boolean online = last != null && last.getLogoutTime() == null;
+        boolean online = last != null && last.getLogoutTime() == null
+                && last.getLoginTime().isAfter(Instant.now().minus(30, ChronoUnit.MINUTES));
         return new UserAnalyticsDto(
                 u.getId(), u.getName(), u.getEmail(), u.getRole().name(), u.getCreatedAt(),
                 lastLogin, lastLogout, lastSession, totalLogins, totalDuration, online
