@@ -1,0 +1,112 @@
+{
+  "project_name": "AI Spotlight",
+  "app_type": "hybrid_fullstack (animated marketing landing page + authenticated SaaS dashboards)",
+  "emotional_archetype": "ARCHETYPE 7: ELECTRIC & NEON / EDITORIAL TECH (Future, Precision, Intelligence)",
+  "theme": "Dark Editorial Mode with High-Precision Contrast & Kinetic Triggers",
+  "colors": {
+    "background_void": "#0B0A10",
+    "surface_card": "#15151E",
+    "surface_elevated": "#232330",
+    "surface_glass": "rgba(21, 21, 30, 0.75)",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_highlight": "rgba(255, 107, 53, 0.4)",
+    "text_heading": "#EBEBF5",
+    "text_body": "#9A9AB0",
+    "text_muted": "#58586A",
+    "primary_accent": "#FF6B35",
+    "primary_accent_hover": "#E05522",
+    "secondary_beam": "#00E5FF",
+    "intelligence_purple": "#7C3AED",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "danger": "#EF4444",
+    "forbidden_colors": ["#7351B7", "#1B93A4", "pure #000000 without tint"]
+  },
+  "typography": {
+    "font_family_heading": "'Space Grotesk', 'Cabinet Grotesk', 'Outfit', sans-serif",
+    "font_family_body": "'Inter', 'DM Sans', system-ui, sans-serif",
+    "font_family_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none",
+    "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+    "h3_subsection": "text-xl sm:text-2xl font-semibold tracking-normal",
+    "h4_card": "text-lg sm:text-xl font-medium",
+    "body_text": "text-base leading-relaxed text-[#9A9AB0]",
+    "caption_label": "text-xs font-mono uppercase tracking-[0.2em] text-[#FF6B35]"
+  },
+  "image_urls": {
+    "hero_visual": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwyfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbmV1cmFsJTIwdGVjaG5vbG9neSUyMGZ1dHVyZXxlbnwwfHx8fDE3OTAyNjcwNjh8MA&ixlib=rb-4.1.0&q=85",
+    "neural_network_sphere": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbmV1cmFsJTIwdGVjaG5vbG9neSUyMGZ1dHVyZXxlbnwwfHx8fDE3OTAyNjcwNjh8MA&ixlib=rb-4.1.0&q=85",
+    "robot_assistant": "https://images.unsplash.com/photo-1737644467636-6b0053476bb2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbmV1cmFsJTIwdGVjaG5vbG9neSUyMGZ1dHVyZXxlbnwwfHx8fDE3OTAyNjcwNjh8MA&ixlib=rb-4.1.0&q=85",
+    "industry_healthcare": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxoZWFsdGhjYXJlJTIwbWVkaWNhbCUyMHRlY2hub2xvZ3klMjBhaXxlbnwwfHx8fDE3OTAyNjcwNzd8MA&ixlib=rb-4.1.0&q=85",
+    "industry_education": "https://images.unsplash.com/photo-1771765764892-91f2ed4ddbf4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxmdXR1cmUlMjBlZHVjYXRpb24lMjBsZWFybmluZyUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzkwMjY3MDc3fDA&ixlib=rb-4.1.0&q=85",
+    "industry_business": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBidXNpbmVzcyUyMGFuYWx5dGljcyUyMGRhc2hib2FyZHxlbnwwfHx8fDE3OTAyNjcwNzh8MA&ixlib=rb-4.1.0&q=85",
+    "industry_daily_life": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHw0fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbmV1cmFsJTIwdGVjaG5vbG9neSUyMGZ1dHVyZXxlbnwwfHx8fDE3OTAyNjcwNjh8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "layout_and_grids": {
+    "landing_page_grid": "MODE A: THE TETRIS GRID (col-span-full / col-span-8 / col-span-4 with wide gaps 2rem-3rem)",
+    "dashboard_grid": "MODE B: HIGH DENSITY GRID (grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6)",
+    "container_padding": "px-4 sm:px-6 lg:px-12 py-12 lg:py-20",
+    "card_padding": "p-6 sm:p-8"
+  },
+  "motion_and_animations": {
+    "library": "framer-motion (or AOS / custom CSS keyframes with IntersectionObserver)",
+    "effects": [
+      "Smooth sticky glass navbar backdrop blur (backdrop-blur-xl bg-[#15151E]/80)",
+      "Hero fade-in-up staggering with spring physics",
+      "Tracing beam border highlight on hover for spotlight cards",
+      "Interactive data cards with scale-up micro transitions (hover:-translate-y-1 hover:border-[#FF6B35]/50)",
+      "Reduced motion fallback with prefers-reduced-motion media query"
+    ]
+  },
+  "key_components_structure": {
+    "public_landing": {
+      "nav": "Brand logo, links: What is AI, Industry Impact, AI Trends, Resources, CTA: Sign Up / Login",
+      "hero": "Headline, Subtitle, Dual CTAs ('Explore AI Pulse', 'Get Started'), Animated 3D/Neural background image overlay (max black/40 overlay)",
+      "what_is_ai": "Editorial interactive breakdown of Artificial Intelligence vs Machine Learning vs Generative AI",
+      "industry_applications": "4 Interactive bento cards: Healthcare, Education, Business, Daily Life with custom icons and real imagery",
+      "ai_trends_timeline": "Horizontally scrollable/interactive timeline of 2026 AI breakthroughs (Autonomous Agents, Multimodal Models, Quantum Integration)",
+      "cta_section": "High-impact card with glowing tracing border and quick sign-up trigger",
+      "footer": "Dark elevated surface with quick links, tech stack badges, copyright"
+    },
+    "user_dashboard": {
+      "welcome_header": "Personalized greeting ('Welcome back, [Username]'), status badges, quick search bar",
+      "profile_card": "Avatar, user role, session stats, email, account preferences toggle",
+      "ai_resources_hub": "Filterable library (Articles, AI Tools, Learning Modules) with search, tag filters (e.g., #PromptEngineering, #LLMs), bookmark toggle",
+      "interactive_tool_playground": "Interactive prompt sandbox or AI readiness calculator widget for end-user engagement"
+    },
+    "admin_dashboard": {
+      "kpi_metrics_grid": "4 metric cards: Total Active Users, Avg Session Duration, Daily Login Frequency, System Health",
+      "analytics_charts": "Recharts line/bar/area charts for Daily Active Users (DAU) and Session Duration over time",
+      "user_management_table": "Full-featured data table: Username, Email, Role, Last Login, Logout Time, Session Duration, Status. Features: real-time Search filter, Column sort, Pagination, Export CSV, Filter by role/date range"
+    }
+  },
+  "accessibility_and_testing": {
+    "wcag_compliance": "AA standard: Text contrast > 4.5:1 on background void (#0B0A10) and surface cards (#15151E)",
+    "hover_contrast_rule": "Explicit text color on hover (hover:text-white hover:bg-[#FF6B35])",
+    "testing_data_testids": {
+      "nav_login_button": "data-testid=\"nav-login-button\"",
+      "nav_signup_button": "data-testid=\"nav-signup-button\"",
+      "hero_cta_button": "data-testid=\"hero-cta-button\"",
+      "login_form": "data-testid=\"login-form\"",
+      "signup_form": "data-testid=\"signup-form\"",
+      "email_input": "data-testid=\"email-input\"",
+      "password_input": "data-testid=\"password-input\"",
+      "submit_auth_button": "data-testid=\"submit-auth-button\"",
+      "user_profile_card": "data-testid=\"user-profile-card\"",
+      "resource_search_input": "data-testid=\"resource-search-input\"",
+      "resource_filter_badge": "data-testid=\"resource-filter-badge\"",
+      "admin_users_table": "data-testid=\"admin-users-table\"",
+      "admin_table_search": "data-testid=\"admin-table-search\"",
+      "admin_chart_dau": "data-testid=\"admin-chart-dau\"",
+      "admin_chart_session_time": "data-testid=\"admin-chart-session-time\""
+    }
+  },
+  "instructions_to_main_agent": [
+    "Follow dark editorial design style with Void (#0B0A10) background, Orbital (#15151E) cards, and Voltage Orange (#FF6B35) CTA accents.",
+    "Do NOT use generic blue/purple-on-white gradients or default center-aligned basic pages.",
+    "Ensure all interactive elements have data-testid attributes specified in testing_data_testids.",
+    "Use Framer Motion or smooth CSS transitions for scroll-triggered entrance animations.",
+    "Ensure standard Bootstrap 5 classes or Tailwind utilities are seamlessly integrated without class conflicts.",
+    "Include both User Dashboard and Admin Dashboard with responsive tabs, tables, sorting/filtering, and Recharts charts."
+  ]
+}
