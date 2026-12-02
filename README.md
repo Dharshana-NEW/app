@@ -2,13 +2,6 @@
 
 A full-stack web application that showcases the importance and real-world applications of Artificial Intelligence, with separate **User** and **Admin** dashboards, JWT-based role-based access control, and session analytics.
 
-![Java](https://img.shields.io/badge/Java-17-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-REST%20API-brightgreen)
-![React](https://img.shields.io/badge/React-SPA-61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-8%2B-blue)
-![License](https://img.shields.io/badge/status-active-success)
-
-![Landing page](docs/screenshots/01-landing-hero.png)
 
 ---
 
@@ -16,7 +9,6 @@ A full-stack web application that showcases the importance and real-world applic
 
 - [Tech Stack](#tech-stack)
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [Architecture and Production Readiness](#architecture-and-production-readiness)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
@@ -64,38 +56,6 @@ A full-stack web application that showcases the importance and real-world applic
 
 ---
 
-## Screenshots
-
-### Landing page
-
-| Hero section | AI across industries |
-|:---:|:---:|
-| ![Hero](docs/screenshots/01-landing-hero.png) | ![Industries](docs/screenshots/02-landing-industries.png) |
-
-### Authentication
-
-| Login | Sign up |
-|:---:|:---:|
-| ![Login](docs/screenshots/03-login.png) | ![Sign up](docs/screenshots/04-signup.png) |
-
-### User dashboard
-
-| Dashboard and profile card | AI resource library |
-|:---:|:---:|
-| ![User dashboard](docs/screenshots/05-user-dashboard.png) | ![Resource library](docs/screenshots/06-resource-library.png) |
-
-### Admin dashboard
-
-| KPI cards and charts | User analytics table |
-|:---:|:---:|
-| ![Admin overview](docs/screenshots/07-admin-overview.png) | ![Analytics table](docs/screenshots/08-admin-analytics-table.png) |
-
-### Responsive design
-
-![Mobile view](docs/screenshots/09-mobile-view.png)
-
----
-
 ## Architecture and Production Readiness
 
 | Requirement | Status |
@@ -136,7 +96,6 @@ ai-spotlight/
 │       ├── components/            # DashNavbar, ProtectedRoute
 │       ├── pages/                 # Landing, Login, Signup, UserDashboard, AdminDashboard
 │       └── utils/format.js
-├── docs/screenshots/              # README images
 ├── API_DOCUMENTATION.md
 └── scripts/bootstrap.sh
 ```
