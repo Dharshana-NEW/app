@@ -2,6 +2,11 @@
 
 A full-stack web application that showcases the importance and real-world applications of Artificial Intelligence, with separate **User** and **Admin** dashboards, JWT-based role-based access control, and session analytics.
 
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-REST%20API-brightgreen)
+![React](https://img.shields.io/badge/React-SPA-61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-8%2B-blue)
+![License](https://img.shields.io/badge/status-active-success)
 
 ---
 
